@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "action": "add",
+      "domain": "example.com",
+      "record": {"name": "@", "type": "MX", "content": "mail.example.net.", "ttl": 3600, "prio": 10}
+    }
+  ]
+}

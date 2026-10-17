@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "operations": [
+    {
+      "action": "add",
+      "domain": "example.com",
+      "record": {"name": "new", "type": "A", "content": "192.0.2.20", "ttl": 300}
+    },
+    {
+      "action": "edit",
+      "domain": "example.com",
+      "id": "REPLACE_WITH_ID_FROM_EXPORT",
+      "expect": {"name": "www", "type": "A", "content": "192.0.2.10", "ttl": 300},
+      "record": {"name": "www", "type": "A", "content": "192.0.2.20", "ttl": 300}
+    },
+    {
+      "action": "delete",
+      "domain": "example.com",
+      "id": "REPLACE_WITH_ANOTHER_ID_FROM_EXPORT",
+      "expect": {"name": "old", "type": "TXT", "content": "remove-this-example", "ttl": 300}
+    }
+  ]
+}

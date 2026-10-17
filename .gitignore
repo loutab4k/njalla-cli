@@ -1,0 +1,12 @@
+/njalla-cli
+/njalla-cli-*
+/njalla-backups/
+/backups/
+/records-*.json
+/changes.json
+*.test
+*.out
+.env
+.local-status.md
+.serena/
+AGENT_LEARNINGS.md
