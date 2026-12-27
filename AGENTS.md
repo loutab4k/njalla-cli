@@ -19,7 +19,7 @@ Run from the repository root (no credentials or live Njalla API calls required):
 - `golangci-lint run`
 - `python3 scripts/check-docs.py` (links, headings, JSON, shell syntax, offline `validate -plan` on examples)
 - `gofmt -l *.go` and `sh -n install.sh`
-- `~/Projects/home/shared/bin/project-gate` (runs `go vet ./...`, `go test -race ./...`, `golangci-lint run`, and validates `Security profiles:`)
+- `~/Projects/dotfiles/shared/bin/project-gate` (runs `go vet ./...`, `go test -race ./...`, `golangci-lint run`, and validates `Security profiles:`)
 
 ## Agent Notes
 
